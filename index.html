@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Data Insight Studio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1>Data Insight Studio</h1>
+        <p class="subtitle">
+          Upload a CSV or JSON file to automatically analyze your data, visualize trends,
+          and get plain-language insights.
+        </p>
+      </header>
+
+      <section class="card upload-card">
+        <label for="fileInput" class="file-label">Choose a data file</label>
+        <input id="fileInput" type="file" accept=".csv,.json,application/json,text/csv" />
+        <p class="hint">Supported formats: CSV and JSON (array of objects).</p>
+      </section>
+
+      <section id="status" class="status">Upload a file to get started.</section>
+
+      <section id="overview" class="card hidden">
+        <h2>Dataset Overview</h2>
+        <div id="overviewGrid" class="overview-grid"></div>
+      </section>
+
+      <section id="insights" class="card hidden">
+        <h2>Insights in Plain Language</h2>
+        <ul id="insightsList"></ul>
+      </section>
+
+      <section id="charts" class="card hidden">
+        <h2>Charts</h2>
+        <div class="chart-wrap">
+          <h3 id="barChartTitle">Category Frequency</h3>
+          <canvas id="barChart" width="900" height="300"></canvas>
+        </div>
+        <div class="chart-wrap">
+          <h3 id="histTitle">Numeric Distribution</h3>
+          <canvas id="histChart" width="900" height="300"></canvas>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,11 @@
+region,sales,profit,segment
+North,1200,320,SMB
+South,900,210,Enterprise
+East,1500,410,SMB
+West,1100,260,Mid-Market
+North,1700,500,Enterprise
+South,800,150,SMB
+East,1300,360,Mid-Market
+West,950,180,SMB
+North,1600,470,Enterprise
+East,1400,390,SMB
